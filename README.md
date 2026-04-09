@@ -1,4 +1,6 @@
-роект — база фільмів для навчального прикладу з використанням Django і PostgreSQL.
+# Cinema Django Project
+
+Проект — база фільмів для навчального прикладу з використанням Django і PostgreSQL.
 
 ---
 
@@ -15,8 +17,14 @@
 1. Клонувати репозиторій:
 
 ```bash
-git clone <URL_твого_репозиторію>
-cd <назва_проекту>
+git clone https://github.com/HalasOleh/cinema-django.git
+cd cinema-django
+
+Опис моделей
+Genre – жанри фільмів (Action, Drama, Comedy тощо)
+Director – режисери (ім’я, прізвище)
+Movie – фільми (назва, рік, рейтинг, жанр, режисер, доступність)
+Review – відгуки на фільми (оцінка, текст, зв’язок з Movie)
 
 Всі секрети (SECRET_KEY, DB_PASSWORD) перенесені у `.env` файл.  
 Django зчитує їх через `python-dotenv`:
